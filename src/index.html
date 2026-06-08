@@ -1,0 +1,758 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="/dist/output.css" rel="stylesheet">
+  <title>私のポートフォリオ</title>
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- slickのCSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.css">
+</head>
+<!-- output css -->
+<link rel="stylesheet" href="../dist/output.css">
+
+<body id="top" class="font-poppins bg-body text-white">
+  <!-- loading UI section -->
+  <!-- <div class="first-page">
+		<div class="typing-animation"></div>
+		<button class="start-btn">CLICK</button>
+	</div> -->
+
+  <!-- header section -->
+  <header>
+    <div class="mx-auto flex justify-between items-center px-8 md:px-14 lg:px-24 py-3 w-full sm:fixed top-0 z-50 bg-body">
+      <a href="#home" class="text-lg font-bold">私のポートフォリオ</a>
+      <div class="space-x-8 hidden lg:flex items-center">
+        <a href="#profile" class="hover:text-selected-text transition-all duration-300">プロフィール</a>
+        <a href="#portfolio" class="hover:text-selected-text transition-all duration-300">ポートフォリオ</a>
+        <a href="#skills" class="hover:text-selected-text transition-all duration-300">スキル一覧</a>
+        <a href="#contact"><button class="bg-theme py-2 px-6 font-bold hover:bg-purple-600 rounded-lg transition-all duration-300">お問い合わせ</button></a>
+      </div>
+      <div class="lg:hidden">
+        <!-- <i id="sp-menu" class="fa-solid fa-bars"></i> -->
+        <!-- SP nav menu -->
+        <div class="menu">
+          <div class="nav-icon" id="menu-icon">
+            <div class="nav-bar top"></div>
+            <div class="nav-bar middle"></div>
+            <div class="nav-bar bottom"></div>
+          </div>
+        </div>
+        <!-- overlay -->
+        <div id="overlay"></div>
+
+        <!-- menu-content -->
+        <div id="menu-content">
+          <ul class="overlay-items">
+            <li><a href="#home" class="overlay-item">ホーム</a></li>
+            <li class="hidden sm:block"><a href="#profile" class="overlay-item">プロフィール</a></li>
+            <li><a href="#portfolio" class="overlay-item">ポートフォリオ</a></li>
+            <li><a href="#skills" class="overlay-item">スキル一覧</a></li>
+            <li><a href="#contact" class="overlay-item">お問い合わせ</a></li>
+          </ul>
+          <ul class="overlay-sns">
+            <li><a href="https://twitter.com/">Twitter</a></li>
+            <li><a href="https://www.facebook.com/">facebook</a></li>
+            <li><a href="https://www.instagram.com/">instagram</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- hero section -->
+  <div id="home" class="flex justify-center items-center px-8 md:px-0 w-full mx-auto min-h-screen bg-[url('../dist/images/first_view.jpg')] bg-cover bg-center">
+    <div class="flex flex-wrap md:flex-nowrap">
+      <div class="mx-auto md:mr-80 md:pl-10 justify-center md:justify-start w-full flex flex-wrap -translate-y-20 sm:translate-y-0">
+        <h2 class="typing font-lora text-xl sm:text-3xl min-w-full text-center md:text-left"></h2>
+        <h2 id="hero-title" class="mt-6 font-bold text-4xl md:text-6xl xl:text-7xl text-center md:text-left opacity-0 transition-all">
+          あなたオリジナルの<br>
+          美しいサイトを<br>
+          作ります
+        </h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Haguruma UI section -->
+  <div id="profile" class="container mt-72 flex justify-between items-center w-full mx-auto lg:bg-gradient-to-r from-white to-black">
+    <section class="hidden sm:block w-full px-8 md:px-14 lg:px-24">
+      <div class="absolute z-10">
+        <h2 class="secondary-title">自己紹介</h2>
+        <p class="section-paragraph">私の経歴を簡単にまとめました。</p>
+      </div>
+
+      <div class="main w-full h-screen relative">
+        <div class="overlay hidden lg:block"></div>
+        <div class="information hidden lg:block">
+          <img src="../dist/images/PC_log.png" class="pc-logo w-56">
+          <div id="circle">
+            <div class="feature one">
+              <i class="fa-solid fa-user-secret"></i>
+              <div>
+                <h1>My Phot</h1>
+                <p>I grew up in a hot spring town</p>
+              </div>
+            </div>
+            <div class="feature two">
+              <i class="fa-solid fa-gears"></i>
+              <div>
+                <h1>Background</h1>
+                <p>I majoring in engineering</p>
+              </div>
+            </div>
+            <div class="feature three">
+              <i class="fa-solid fa-dumbbell"></i>
+              <div>
+                <h1>Former Job</h1>
+                <p>Production engineering position</p>
+              </div>
+            </div>
+            <div class="feature four">
+              <i class="fa-solid fa-file-invoice"></i>
+              <div>
+                <h1>My Hobby</h1>
+                <p>i'm a Power Lifter</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- slick UI section -->
+        <div class="slider w-[400px] h-[600px] mx-auto border border-white absolute top-[70%] lg:top-[50%] left-[8%] sm:left-[25%] lg:left-[65%] xl:left-[60%] -translate-y-1/2 px-2 sm:px-8">
+          <div>
+            <div class="article">
+              <div>
+                <p class="title">名前</p>
+                <p>阿知良 憲（あちら さとし） </p>
+              </div>
+              <div>
+                <p class="title">生年月日</p>
+                <p>1997年04月22日（29）
+                </p>
+              </div>
+              <div class="flex justify-center">
+                <img src="../dist/images/profil_fot.JPG" class="w-[250px] md:w-full">
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="article">
+              <h3>経歴</h3>
+              <div>
+                <p>2018/03</p>
+                <p>石川工業高等専門学校 卒業</p>
+              </div>
+              <div>
+                <p>2020/03</p>
+                <p>豊橋技術科学大学 卒業</p>
+              </div>
+              <div>
+                <p>2022/03</p>
+                <p>豊橋技術科学大学 工学研究科 <br>機械工学専攻 修了</p>
+              </div>
+              <div>
+                <p>2023/09</p>
+                <p>ヤマハ株式会社 退社</p>
+              </div>
+              <div>
+                <p>2024/6</p>
+                <p>IIP金沢近岡校 <br>Webプログラミング科 卒業</p>
+              </div>
+              <div>
+                <p>2026/3</p>
+                <p>株式会社アスタース 退社</p>
+              </div>
+              <div>
+                <p>2026/5</p>
+                <p>株式会社Kronos 入社 <br>現在に至る</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="article">
+              <h3>前職の職務内容</h3>
+              <div>
+                <p>
+                  ヤマハでは楽器を作る会社にて生産技術職に従事しました。主にトランペットやチューバ等の管楽器を担当し、CADを用いた治工具設計や既存治具の改良を行いました。<br/>
+                  その後、IT業界に転職し、フロントはReact/TypeScript、バックエンドはJava/SpringBootを用いてWebアプリケーションの開発に従事しています。
+              </p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="article">
+              <h3>趣味</h3>
+              <div>・パワーリフティング</div>
+              <div>スクワット、ベンチプレス、デッドリフトの3種の合計重量を競うスポーツです。先日出場した大会で県新記録を樹立しました。</div>
+              <div>・サウナ</div>
+              <div>浜松に住んでいた頃はサウナの聖地「しきじ」に通っていました。</div>
+              <div>・コーヒーの豆を挽くこと</div>
+              <div>コーヒーは毎日3,4杯は飲みます。</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- portfolio section -->
+  <div id="portfolio" class="container mt-60 flex justify-between items-center px-8 md:px-14 lg:px-24 w-full mx-auto">
+    <section class="w-full">
+      <h2 class="secondary-title">私のポートフォリオ</h2>
+      <p class="section-paragraph">私の作ってきたWebサイト・アプリケーションがこちらです。</p>
+
+      <div class="text-center w-full mb-20 mt-20">
+        <h2 class="text-2xl mb-10">模写Webサイト</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <a href="/copy_site/KISSA/html/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="カフェのホームページ"
+            data-description="グリッドページ、2カラムページ、レスポンシブ対応などHP制作における基礎的なレイアウトを学ぶために模写しました。"
+            data-tech="HTML5, CSS3, JavaScript"
+            data-url="/copy_site/KISSA/html/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">カフェのホームページ</h2>
+                <p class="text-sm">グリッドページ、2カラムページ、レスポンシブ対応などHP制作における基礎的なレイアウトを学ぶために模写しました。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・HTML5</li>
+                  <li class="text-sm">・CSS3</li>
+                  <li class="text-sm">・JavaScript</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/copy_site01.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/copy_site/JavaScript_practice/02/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="旅するブロガーのブログサイト"
+            data-description="サイドバーのある2カラムのレイアウトはWordPressでもよく使用されるため、この定番のレイアウトを学ぶために模写しました。"
+            data-tech="HTML5, CSS3, JavaScript"
+            data-url="/copy_site/JavaScript_practice/02/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">旅するブロガーのブログサイト</h2>
+                <p class="text-sm">サイドバーのある2カラムのレイアウトはWordPressでもよく使用されるため、この定番のレイアウトを学ぶために模写しました。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・HTML5</li>
+                  <li class="text-sm">・CSS3</li>
+                  <li class="text-sm">・JavaScript</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/copy_site02.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/copy_site/JavaScript_practice/04/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="スニーカー専門のニュースメディア"
+            data-description="jQueryを用いてカルーセルスライダーやスムーススクロールを実装する練習として模写しました。"
+            data-tech="HTML5, CSS3, jQuery"
+            data-url="/copy_site/JavaScript_practice/04/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">スニーカー専門のニュースメディア</h2>
+                <p class="text-sm">jQueryを用いてカルーセルスライダーやスムーススクロールを実装する練習として模写しました。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・HTML5</li>
+                  <li class="text-sm">・CSS3</li>
+                  <li class="text-sm">・jQuery</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/copy_site03.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/copy_site/bootstrap_coporate_site/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="企業のコーポレートサイト"
+            data-description="BootStrapを用いた実装練習。フレームワークを使用することでCSSを直接記述するよりも効率的に制作を進める練習として模写しました。"
+            data-tech="HTML5, Bootstrap5"
+            data-url="/copy_site/bootstrap_coporate_site/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">企業のコーポレートサイト</h2>
+                <p class="text-sm">BootStrapを用いた実装練習。フレームワークを使用することでCSSを直接記述するよりも効率的に制作を進める練習として模写しました。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・HTML5</li>
+                  <li class="text-sm">・BootStrap5</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/copy_site04.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/copy_site/JavaScript_practice/03/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="家具製品のECサイト"
+            data-description="Flexboxを使用したグリッドレイアウトとハンバーガーメニューのコーディング練習として模写しました。"
+            data-tech="HTML5, CSS3, JavaScript"
+            data-url="/copy_site/JavaScript_practice/03/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">家具製品のECサイト</h2>
+                <p class="text-sm">Flexboxを使用したグリッドレイアウトとハンバーガーメニューのコーディング練習として模写しました。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・HTML5</li>
+                  <li class="text-sm">・CSS3</li>
+                  <li class="text-sm">・JavaScript</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/copy_site05.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/copy_site/JavaScript_practice/01/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="フォトグラファーのポートフォリオサイト"
+            data-description="写真作品を紹介するシンプルなポートフォリオサイトです。マークアップの基礎練習として模写しました。"
+            data-tech="HTML5, CSS3, JavaScript"
+            data-url="/copy_site/JavaScript_practice/01/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">フォトグラファーのポートフォリオサイト</h2>
+                <p class="text-sm">写真作品を紹介するシンプルなポートフォリオサイトです。マークアップの基礎練習として模写しました。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・HTML5</li>
+                  <li class="text-sm">・CSS3</li>
+                  <li class="text-sm">・JavaScript</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/copy_site07.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+        </div>
+      </div>
+
+      <div class="text-center w-full mb-20 mt-20">
+        <h2 class="text-2xl mb-10">ミニアプリケーション</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <a href="/my_app/capture_app/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="ボットによるアクセスを防ぐアプリ"
+            data-description="WebAPIを用いてランダムな画像を取得し、指定した画像を選択することでコンピューターを操作しているのが人間なのかボットなのかを判定してくれるアプリを作りました。"
+            data-tech="外部API, Ajax, JavaScript"
+            data-url="/my_app/capture_app/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">ボットによるアクセスを防ぐアプリ</h2>
+                <p class="text-sm">WebAPIを用いてランダムな画像を取得し、指定した画像を選択することでコンピューターを操作しているのが人間なのかボットなのかを判定してくれるアプリを作りました。</p>
+                <p class="text-sm font-bold mt-4">注目ポイント</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・外部APIとAjax</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/mini-app01.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+
+          <a href="/my_app/Basic/Omikuji/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="あみくじアプリ"
+            data-description="今日の運勢をランダムで出力するおみくじアプリを作りました。"
+            data-tech="JavaScript"
+            data-url="/my_app/Basic/Omikuji/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">あみくじアプリ</h2>
+                <p class="text-sm">今日の運勢をランダムで出力するおみくじアプリを作りました。</p>
+                <p class="text-sm font-bold mt-4">注目ポイント</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・ランダム値の出力</li>
+                </ul>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/mini-app02.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+
+          <a href="/my_app/Basic/PasswordGeneratior/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="パスワードジェネレータ"
+            data-description="ランダムなパスワードを生成するアプリ。記号や数字を含めるかは任意に選択でき、パスワードの長さも自由に変更できる仕様になっています。"
+            data-tech="JavaScript"
+            data-url="/my_app/Basic/PasswordGeneratior/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">パスワードジェネレータ</h2>
+                <p class="text-sm">ランダムなパスワードを生成するアプリ。記号や数字を含めるかは任意に選択でき、パスワードの長さも自由に変更できる仕様になっています。</p>
+                <p class="text-sm font-bold mt-4">注目ポイント</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・スライダーの範囲調整</li>
+                </ul>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/mini-app03.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/my_app/Advance/MySlotMachine/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="スロットアプリ"
+            data-description="ランダムに切り替わるスロットを揃えるゲームアプリ。それぞれのパネルは同じクラスのインスタンスであり、変更や再利用が容易にできる仕様になっています。"
+            data-tech="JavaScript"
+            data-url="/my_app/Advance/MySlotMachine/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">スロットアプリ</h2>
+                <p class="text-sm">ランダムに切り替わるスロットを揃えるゲームアプリ。それぞれのパネルは同じクラスのインスタンスであり、変更や再利用が容易にできる仕様になっています。
+                </p>
+                <p class="text-sm font-bold mt-4">注目ポイント</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">クラスの実装と正誤判定</li>
+                </ul>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/mini-app04.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/my_app/Advance/ToDoapp/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="ToDo管理アプリ"
+            data-description="ブラウザのlocalStorageにデータを保存することで、再読み込みしてもToDoリストが消えない仕様のアプリを作りました。"
+            data-tech="JavaScript, localStorage"
+            data-url="/my_app/Advance/ToDoapp/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">ToDo管理アプリ</h2>
+                <p class="text-sm">ブラウザのlocalStorageにデータを保存することで、再読み込みしてもToDoリストが消えない仕様のアプリを作りました。
+                </p>
+                <p class="text-sm font-bold mt-4">注目ポイント</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">localStorageでのデータ管理</li>
+                </ul>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/mini-app05.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/my_app/Basic/OnePiece_quiz/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="4択クイズアプリ"
+            data-description="シンプルなクイズアプリ。DOM操作でJavaScript側から問題を作っているため、問題数や選択肢の数が変わったときに変更しやすい仕様になっています。"
+            data-tech="JavaScript"
+            data-url="/my_app/Basic/OnePiece_quiz/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">4択クイズアプリ</h2>
+                <p class="text-sm">シンプルなクイズアプリ。DOM操作でJavaScript側から問題を作っているため、問題数や選択肢の数が変わったときに変更しやすい仕様になっています。</p>
+                <p class="text-sm font-bold mt-4">注目ポイント</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・DOM操作によるHTMLの書き換え</li>
+                </ul>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/mini-app06.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/my_app/Advance/NumbersGame/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="数字タッチゲームアプリ"
+            data-description="小さい数字から順番にタッチしていき、合計時間を競うゲームアプリ。クラスを使ってパネルを生成しているため拡張性が高く、パネル数を簡単に変更でき、ゲームの難易度を調整できる仕様になっています。"
+            data-tech="JavaScript"
+            data-url="/my_app/Advance/NumbersGame/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">数字タッチゲームアプリ</h2>
+                <p class="text-sm">小さい数字から順番にタッチしていき、合計時間を競うゲームアプリ。クラスを使ってパネルを生成しているため拡張性が高く、パネル数を簡単に変更でき、ゲームの難易度を調整できる仕様になっています。</p>
+                <p class="text-sm font-bold mt-4">注目ポイント</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・クラス、カプセル化の実装</li>
+                </ul>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/mini-app07.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+          <a href="/my_app/Advance/TypingGame/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="タイピングアプリ"
+            data-description="表示された英単語をタイピングしクリアのタイムを競うゲームアプリ。Dateオブジェクトを使ったプレイ時間の計算、keydownイベント使った入力文字の取得などを行っています。"
+            data-tech="JavaScript"
+            data-url="/my_app/Advance/TypingGame/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">タイピングアプリ</h2>
+                <p class="text-sm">表示された英単語をタイピングしクリアのタイムを競うゲームアプリ。Dateオブジェクトを使ったプレイ時間の計算、keydownイベント使った入力文字の取得などを行っています。</p>
+                <p class="text-sm font-bold mt-4">注目ポイント</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・入力文字の取得と正誤判定</li>
+                </ul>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/mini-app08.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+        </div>
+      </div>
+
+      <div class="text-center w-full mb-20 mt-20">
+        <h2 class="text-2xl mb-10">自作Webサイト</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <a href="https://achira-code.main.jp/my_site/01/" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="スポーツ大会のHP"
+            data-description="パワーリフティングというスポーツの大会を宣伝するHP。ファーストビューやカルーセルはフルスクリーンの背景を使用することでインパクト重視のデザインにしました。"
+            data-tech="Sass, jQuery, PHP"
+            data-url="https://achira-code.main.jp/my_site/01/">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">スポーツ大会のHP</h2>
+                <p class="text-sm">パワーリフティングというスポーツの大会を宣伝するHP。ファーストビューやカルーセルはフルスクリーンの背景を使用することでインパクト重視のデザインにしました。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・Sass</li>
+                  <li class="text-sm">・jQuery</li>
+                  <li class="text-sm">・PHP</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/my_site01.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+
+          <a href="/my_site/zoo_site_renewal/src/index.html" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="石川動物園HPのリニューアル"
+            data-description="いしかわ動物園からサイトリニューアルの依頼がきたと仮定して、既存のHPを基にリニューアルサイトを制作しました。既存HPとは別角度の雰囲気を持つサイトを意識しました。コンセプトは「Neo動物園」です。"
+            data-tech="Tailwind CSS, JavaScript"
+            data-url="/my_site/zoo_site_renewal/src/index.html">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">石川動物園HPのリニューアル</h2>
+                <p class="text-sm">いしかわ動物園からサイトリニューアルの依頼がきたと仮定して、既存のHPを基にリニューアルサイトを制作しました。既存HPとは別角度の雰囲気を持つサイトを意識しました。コンセプトは「Neo動物園」です。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・tailwindCSS</li>
+                  <li class="text-sm">・JavaScript</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/my_site02.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+
+          <a href="https://achira-code.main.jp/my_site/03/" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="古本を紹介＆販売するサイト"
+            data-description="WordPressを使った読書がテーマのサイト。ECサイトをゼロから作るのは膨大なコストがかかってしまうが、既存のプラットフォーム（メルカリ）と組み合わせることで決済機能など開発コストが大きい部分を丸ごと省略しました。"
+            data-tech="WordPress, PHP"
+            data-url="https://achira-code.main.jp/my_site/03/">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">古本を紹介＆販売するサイト</h2>
+                <p class="text-sm">WordPressを使った読書がテーマのサイト。ECサイトをゼロから作るのは膨大なコストがかかってしまうが、既存のプラットフォーム（メルカリ）と組み合わせることで決済機能など開発コストが大きい部分を丸ごと省略しました。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・WordPress</li>
+                  <li class="text-sm">・PHP</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/my_site03.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+
+          <a href="https://ptrm-k2de.vercel.app/" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="パーソナルトレーニング管理サイト"
+            data-description="パーソナルトレーニングの記録・管理を行うWebアプリケーション。Supabaseをバックエンドとして活用し、トレーニングデータをリアルタイムで管理できる仕様になっています。"
+            data-tech="TypeScript, Supabase, Vite, GitHub Actions"
+            data-url="https://ptrm-k2de.vercel.app/">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">パーソナルトレーニング管理サイト</h2>
+                <p class="text-sm">パーソナルトレーニングの記録・管理を行うWebアプリケーション。Supabaseをバックエンドとして活用し、トレーニングデータをリアルタイムで管理できる仕様になっています。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・TypeScript</li>
+                  <li class="text-sm">・Supabase</li>
+                  <li class="text-sm">・Vite</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/my_site04.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+
+          <a href="https://recode-app-react.vercel.app/" class="box w-full h-full relative transition-all duration-700 overflow-hidden"
+            data-modal="true"
+            data-title="思い出音声アプリ"
+            data-description="思い出の音声を記録・保存できるWebアプリケーション。ReactとSupabaseを組み合わせ、音声データをクラウドで管理できる仕様になっています。"
+            data-tech="React, Supabase, GitHub Actions"
+            data-url="https://recode-app-react.vercel.app/">
+            <div class="relative">
+              <div class="hover-effect px-8 sm:px-28 md:px-3 py-3 w-full h-72 rounded-md object-cover cursor-pointer bg-gray-400 absolute -top-72 opacity-0 transition-all duration-300 flex flex-col justify-center">
+                <h2 class="text-base font-bold mb-3 text-center">思い出音声アプリ</h2>
+                <p class="text-sm">思い出の音声を記録・保存できるWebアプリケーション。ReactとSupabaseを組み合わせ、音声データをクラウドで管理できる仕様になっています。</p>
+                <p class="text-sm font-bold mt-4">使用言語</p>
+                <ul class="text-sm text-left mx-auto">
+                  <li class="text-sm">・React</li>
+                  <li class="text-sm">・Supabase</li>
+                  <li class="text-sm">・Vite</li>
+                  <li class="text-sm">・GitHub Actions</li>
+                </ul>
+              </div>
+            </div>
+            <img src="../dist/images/my_site05.jpg" alt="" class="w-full h-72 rounded-md object-cover cursor-pointer">
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- skill section -->
+  <div id="skills" class="container mt-64 flex justify-between items-center px-8 md:px-14 lg:px-24 w-full mx-auto">
+    <section class="w-full">
+      <h2 class="secondary-title">スキルスタック</h2>
+      <p class="section-paragraph">以下の言語やツールを勉強してきました。</p>
+      <div class="my-16">
+        <div class="border border-purple-300 p-16 lg:px-16 xl:px-32 lg:gap-10 lg:my-20 flex flex-wrap lg:flex-nowrap justify-center lg:justify-start xl:space-x-32 hover:border-yellow-300 transition-all duration-300">
+          <!-- 言語のロゴ -->
+          <div class="mb-6 lg:mb-0 self-center">
+            <i class="fa-brands fa-square-js text-9xl text-yellow-300"></i>
+          </div>
+          <!-- スキルの説明 -->
+          <div class="text-center lg:text-left">
+            <h3 class="text-3xl font-semibold">JavaScript / React</h3>
+            <div class="flex flex-wrap justify-center items-center w-full lg:justify-start mt-6 mb-8 gap-3">
+              <div class="badge">jQuery/Ajax</div>
+              <div class="badge">Web API</div>
+              <div class="badge">React</div>
+            </div>
+            <p class="text-secondary">
+              JavaScriptを用いて動きのあるwebサイトの制作を行います。jQueryを使った簡単なUI作りやWebAPIから外部データを取得してWebアプリケーションを作ることも可能です。</p>
+          </div>
+        </div>
+        <div class="my-16">
+          <div class="border border-purple-300 p-16 lg:px-16 xl:px-32 lg:gap-10 lg:my-20 flex flex-wrap lg:flex-nowrap justify-center lg:justify-start xl:space-x-32 hover:border-orange-400 transition-all duration-300">
+            <!-- 言語のロゴ -->
+            <div class="mb-6 lg:mb-0 self-center">
+              <i class="fa-brands fa-html5 text-9xl text-orange-400"></i>
+            </div>
+            <!-- スキルの説明 -->
+            <div class="text-center lg:text-left">
+              <h3 class="text-3xl font-semibold">HTML5 / CSS3</h3>
+              <div class="flex flex-wrap justify-center items-center w-full lg:justify-start mt-6 mb-8 gap-3">
+                <div class="badge">Tailwind CSS</div>
+                <div class="badge">Sass</div>
+              </div>
+              <p class="text-secondary">Webの仕組み、Webプログラミングの基本・制作を学び、Webサイト制作事業に従事できる能力を習得しています。レスポンシブWebデザインに対応。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="my-16">
+          <div class="border border-purple-300 p-16 lg:px-16 xl:px-32 lg:gap-10 lg:my-20 flex flex-wrap lg:flex-nowrap justify-center lg:justify-start xl:space-x-32 hover:border-purple-600 transition-all duration-300">
+            <!-- 言語のロゴ -->
+            <div class="mb-6 lg:mb-0 self-center">
+              <i class="fa-brands fa-php text-9xl text-purple-600"></i>
+            </div>
+            <!-- スキルの説明 -->
+            <div class="text-center lg:text-left">
+              <h3 class="text-3xl font-semibold">PHP / MySQL</h3>
+              <div class="flex flex-wrap justify-center items-center w-full lg:justify-start mt-6 mb-8 gap-3">
+                <div class="badge">データ管理</div>
+                <div class="badge">データベース連携</div>
+              </div>
+              <p class="text-secondary">お問い合わせフォームなどを含めた動的なWebサイトを実装可能です。データベースと連携してWebアプリケーションのデータを効率的に管理できます。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="my-16">
+          <div class="border border-purple-300 p-16 lg:px-16 xl:px-32 lg:gap-10 lg:my-20 flex flex-wrap lg:flex-nowrap justify-center lg:justify-start xl:space-x-32 hover:border-green-500 transition-all duration-300">
+            <!-- 言語のロゴ -->
+            <div class="mb-6 lg:mb-0 self-center">
+              <i class="fa-brands fa-java text-9xl text-red-500"></i>
+            </div>
+            <!-- スキルの説明 -->
+            <div class="text-center lg:text-left">
+              <h3 class="text-3xl font-semibold">Java / Spring Boot</h3>
+              <div class="flex flex-wrap justify-center items-center w-full lg:justify-start mt-6 mb-8 gap-3">
+                <div class="badge">Spring Boot</div>
+                <div class="badge">REST API</div>
+              </div>
+              <p class="text-secondary">Spring Bootを用いてRESTful APIの開発を行います。MVCアーキテクチャに基づいたWebアプリケーションの設計・実装が可能です。</p>
+            </div>
+          </div>
+        </div>
+
+    </section>
+  </div>
+
+  <!-- contact section -->
+  <div id="contact" class="container mt-52 mb-20 flex justify-between items-center px-8 md:px-14 lg:px-24 w-full mx-auto">
+    <section class="w-full">
+      <h2 class="secondary-title">お問い合わせ</h2>
+      <p class="section-paragraph">気になることがあればご一報ください。メールにて返信させていただきます。</p>
+
+      <div class="w-full grid lg:grid-cols-2 gap-8 lg:gap-32 mt-16">
+        <form id="contact-form" class="space-y-12">
+          <label for="name" class="font-bold text-xl block mb-6">お名前</label>
+          <input type="text" name="name" id="name" class="w-full px-4 py-4 border border-inputBorder bg-input" required>
+          <label for="mail" class="font-bold text-xl block mb-6">メールアドレス</label>
+          <input type="email" name="mail" id="mail" class="w-full px-4 py-4 border border-inputBorder bg-input" required>
+          <label for="message" class="font-bold text-xl block mb-6">メッセージ</label>
+          <textarea name="message" id="message" cols="80" rows="10" class="w-full px-4 py-4 border border-inputBorder bg-input" required></textarea>
+          <input type="submit" value="送信する" class="bg-theme py-3 px-8 font-bold hover:bg-purple-600 rounded-lg transition-all duration-300">
+
+          <p id="result-message" class="mt-4"></p>
+
+        </form>
+        <div>
+          <p class="text-secondary">080-8691-4933</p>
+          <a href="mailto:achira0422@gmail.com">achira0422@gmail.com</a>
+          <!-- SNS -->
+          <div class="space-x-5 mt-20">
+            <a href="https://twitter.com/">
+              <i class="fa-brands fa-twitter text-3xl text-blue-400"></i>
+            </a>
+            <a href="https://www.facebook.com/">
+              <i class="fa-brands fa-facebook text-3xl text-blue-600"></i>
+            </a>
+            <a href="https://www.instagram.com/">
+              <i class="fa-brands fa-instagram text-3xl text-pink-400"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- top button -->
+  <a href="#top" class="bg-theme hover:bg-selected-text transition-all duration-300 text-white lg:hidden fixed bottom-2 right-2 flex items-center justify-center w-14 h-14 p-5 rounded-full cursor-pointer">^</a>
+
+  <!-- site modal -->
+  <div id="site-modal" class="hidden fixed inset-0 z-50 items-center justify-center">
+    <div id="modal-overlay" class="absolute inset-0 bg-black bg-opacity-70"></div>
+    <div class="relative bg-[#1a1a2e] border border-purple-300 rounded-xl p-8 max-w-lg w-full mx-4 z-10">
+      <button id="modal-close" class="absolute top-4 right-4 text-gray-400 hover:text-white text-3xl leading-none">&times;</button>
+      <h3 id="modal-title" class="text-2xl font-bold mb-4"></h3>
+      <p id="modal-description" class="text-secondary mb-6 text-sm leading-relaxed"></p>
+      <div class="mb-8">
+        <p class="font-bold mb-3">使用技術</p>
+        <div id="modal-tech" class="flex flex-wrap gap-2"></div>
+      </div>
+      <a id="modal-link" href="#" target="_blank" rel="noopener noreferrer"
+        class="inline-block bg-theme py-2 px-6 font-bold hover:bg-purple-600 rounded-lg transition-all duration-300">
+        サイトを見る
+      </a>
+    </div>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.min.js"></script>
+  <!-- slickのJavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <!-- main js -->
+  <script src="main.js"></script>
+</body>
+
+</html>
