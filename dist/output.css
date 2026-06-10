@@ -1451,6 +1451,35 @@ body {
   transform: translateY(-100%) rotate(90deg);
 }
 
+/* 自己紹介セクション: 歯車(.information)とスライダー(.slider)の住み分け
+   lg以下では .information を非表示(HTML側 hidden xl:block)にしているため重ならない。
+   xl以上では歯車を表示しつつ縮小し、スライダーを右に寄せて干渉を防ぐ。 */
+
+@media (min-width: 1280px) {
+  .information {
+    transform: translateY(-50%) scale(0.6);
+    left: -380px;
+  }
+
+  .slider {
+    left: auto;
+    right: 3%;
+    width: 340px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .information {
+    transform: translateY(-50%) scale(1);
+    left: -300px;
+  }
+
+  .slider {
+    right: 5%;
+    width: 400px;
+  }
+}
+
 .add-anime {
   animation: zoom-anime .8s ease-out .2s normal both;
 }
@@ -1621,12 +1650,8 @@ body {
 }
 
 @media (min-width: 1024px) {
-  .lg\:left-auto {
-    left: auto;
-  }
-
-  .lg\:right-\[5\%\] {
-    right: 5%;
+  .lg\:left-\[20\%\] {
+    left: 20%;
   }
 
   .lg\:top-\[50\%\] {
@@ -1640,10 +1665,6 @@ body {
 
   .lg\:mb-0 {
     margin-bottom: 0px;
-  }
-
-  .lg\:block {
-    display: block;
   }
 
   .lg\:flex {
@@ -1698,6 +1719,10 @@ body {
 }
 
 @media (min-width: 1280px) {
+  .xl\:block {
+    display: block;
+  }
+
   .xl\:space-x-32 > :not([hidden]) ~ :not([hidden]) {
     --tw-space-x-reverse: 0;
     margin-right: calc(8rem * var(--tw-space-x-reverse));
