@@ -1621,8 +1621,12 @@ body {
 }
 
 @media (min-width: 1024px) {
-  .lg\:left-\[58\%\] {
-    left: 58%;
+  .lg\:left-auto {
+    left: auto;
+  }
+
+  .lg\:right-\[5\%\] {
+    right: 5%;
   }
 
   .lg\:top-\[50\%\] {
@@ -1694,10 +1698,6 @@ body {
 }
 
 @media (min-width: 1280px) {
-  .xl\:left-\[62\%\] {
-    left: 62%;
-  }
-
   .xl\:space-x-32 > :not([hidden]) ~ :not([hidden]) {
     --tw-space-x-reverse: 0;
     margin-right: calc(8rem * var(--tw-space-x-reverse));
