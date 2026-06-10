@@ -1621,12 +1621,8 @@ body {
 }
 
 @media (min-width: 1024px) {
-  .lg\:left-auto {
-    left: auto;
-  }
-
-  .lg\:right-\[8\%\] {
-    right: 8%;
+  .lg\:left-\[58\%\] {
+    left: 58%;
   }
 
   .lg\:top-\[50\%\] {
@@ -1698,8 +1694,8 @@ body {
 }
 
 @media (min-width: 1280px) {
-  .xl\:right-\[12\%\] {
-    right: 12%;
+  .xl\:left-\[62\%\] {
+    left: 62%;
   }
 
   .xl\:space-x-32 > :not([hidden]) ~ :not([hidden]) {
